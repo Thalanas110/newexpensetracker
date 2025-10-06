@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Sunset Sky Color Palette */
+    --background: 35 20% 97%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Sunset Orange Primary */
+    --primary: 16 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 16 100% 70%;
+    --primary-dark: 16 100% 45%;
+
+    /* Warm Secondary */
+    --secondary: 35 25% 95%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 35 15% 92%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    /* Sunset Accent */
+    --accent: 25 95% 75%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 92%;
+    --ring: 16 100% 60%;
+
+    /* Success Colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning Colors */
+    --warning: 43 100% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Expense Tracking Colors */
+    --expense: 0 84.2% 60.2%;
+    --income: 142 76% 36%;
+    --budget: 220 70% 50%;
+
+    /* Beautiful Gradients */
+    --gradient-sunset: linear-gradient(135deg, hsl(16, 100%, 60%) 0%, hsl(25, 95%, 75%) 50%, hsl(35, 85%, 85%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(220, 70%, 50%) 0%, hsl(16, 100%, 60%) 100%);
+    --gradient-card: linear-gradient(145deg, hsla(0, 0%, 100%, 0.9) 0%, hsla(35, 25%, 95%, 0.8) 100%);
+    
+    /* Elegant Shadows */
+    --shadow-sunset: 0 20px 50px -12px hsla(16, 100%, 60%, 0.25);
+    --shadow-card: 0 4px 20px -4px hsla(0, 0%, 0%, 0.1);
+    --shadow-glass: 0 8px 32px 0 hsla(0, 0%, 0%, 0.1);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Sunset Theme */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 217.2 32.6% 17.5%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 217.2 32.6% 17.5%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 16 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 16 100% 70%;
+    --primary-dark: 16 100% 45%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 25 95% 75%;
+    --accent-foreground: 222.2 84% 4.9%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 16 100% 60%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 43 100% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --expense: 0 84.2% 60.2%;
+    --income: 142 76% 36%;
+    --budget: 220 70% 50%;
+
+    --gradient-sunset: linear-gradient(135deg, hsl(16, 100%, 60%) 0%, hsl(25, 95%, 75%) 50%, hsl(35, 85%, 85%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(220, 70%, 50%) 0%, hsl(16, 100%, 60%) 100%);
+    --gradient-card: linear-gradient(145deg, hsla(217, 33%, 17%, 0.9) 0%, hsla(222, 84%, 5%, 0.8) 100%);
+    
+    --shadow-sunset: 0 20px 50px -12px hsla(16, 100%, 60%, 0.4);
+    --shadow-card: 0 4px 20px -4px hsla(0, 0%, 0%, 0.3);
+    --shadow-glass: 0 8px 32px 0 hsla(0, 0%, 0%, 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Glass morphism utility */
+  .glass {
+    background: var(--gradient-card);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsla(0, 0%, 100%, 0.1);
+    box-shadow: var(--shadow-glass);
+  }
+
+  /* Sunset gradient backgrounds */
+  .bg-gradient-sunset {
+    background: var(--gradient-sunset);
+  }
+
+  .bg-gradient-sky {
+    background: var(--gradient-sky);
+  }
+
+  /* Animation utilities */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes glow {
+    from { box-shadow: 0 0 20px hsla(16, 100%, 60%, 0.2); }
+    to { box-shadow: 0 0 30px hsla(16, 100%, 60%, 0.4); }
+  }
+
+  /* PWA specific styles */
+  .pwa-safe-area {
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
